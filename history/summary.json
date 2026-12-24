@@ -13,7 +13,7 @@
     "time": 140,
     "timeDay": 92,
     "timeWeek": 79,
-    "timeMonth": 92,
+    "timeMonth": 93,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-01-05": 23,
@@ -40,7 +40,7 @@
     "time": 189,
     "timeDay": 174,
     "timeWeek": 183,
-    "timeMonth": 197,
+    "timeMonth": 199,
     "timeYear": 198,
     "dailyMinutesDown": {}
   },
@@ -58,7 +58,7 @@
     "time": 873,
     "timeDay": 614,
     "timeWeek": 840,
-    "timeMonth": 738,
+    "timeMonth": 733,
     "timeYear": 808,
     "dailyMinutesDown": {
       "2026-01-28": 24,
@@ -84,7 +84,7 @@
     "time": 795,
     "timeDay": 616,
     "timeWeek": 762,
-    "timeMonth": 740,
+    "timeMonth": 747,
     "timeYear": 773,
     "dailyMinutesDown": {
       "2026-02-11": 60,
@@ -107,7 +107,7 @@
     "time": 1070,
     "timeDay": 867,
     "timeWeek": 934,
-    "timeMonth": 1033,
+    "timeMonth": 1036,
     "timeYear": 1058,
     "dailyMinutesDown": {
       "2026-01-19": 567,
@@ -135,7 +135,7 @@
     "time": 142,
     "timeDay": 120,
     "timeWeek": 144,
-    "timeMonth": 145,
+    "timeMonth": 146,
     "timeYear": 143,
     "dailyMinutesDown": {
       "2026-11-19": 96
@@ -147,11 +147,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "server-ghost",
     "status": "down",
-    "uptime": "91.70%",
+    "uptime": "91.61%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "86.49%",
+    "uptimeYear": "86.33%",
     "time": 114,
     "timeDay": 0,
     "timeWeek": 0,
@@ -167,7 +167,7 @@
       "2026-07-01": 959,
       "2026-06-30": 1440,
       "2026-08-25": 50,
-      "2026-12-24": 237,
+      "2026-12-24": 1068,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -231,7 +231,7 @@
     "time": 158,
     "timeDay": 129,
     "timeWeek": 183,
-    "timeMonth": 158,
+    "timeMonth": 159,
     "timeYear": 159,
     "dailyMinutesDown": {
       "2026-03-16": 1081,
@@ -249,16 +249,16 @@
     "url": "$SECRET_CLOUD",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "94.05%",
-    "uptimeDay": "51.68%",
-    "uptimeWeek": "61.62%",
+    "uptimeDay": "75.46%",
+    "uptimeWeek": "61.61%",
     "uptimeMonth": "91.17%",
     "uptimeYear": "92.02%",
     "time": 1282,
     "timeDay": 1445,
     "timeWeek": 1614,
-    "timeMonth": 1587,
+    "timeMonth": 1597,
     "timeYear": 1343,
     "dailyMinutesDown": {
       "2026-03-16": 1081,
@@ -303,7 +303,8 @@
       "2026-12-21": 1435,
       "2026-12-20": 1440,
       "2026-12-19": 298,
-      "2026-12-23": 696
+      "2026-12-23": 696,
+      "2026-12-24": 1
     }
   }
 ]
